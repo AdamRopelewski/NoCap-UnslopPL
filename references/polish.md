@@ -33,6 +33,11 @@ Examples for context review:
 - `Technologia przesuwa granicę wykonalności, a człowiek zaczyna traktować nową granicę jak minimum.` stays intact without a demonstrated defect. `Większa liczba zadań` narrows its meaning and loses the actor.
 - `Nie każda minuta spędzona w mediach społecznościowych jest stracona...` can introduce a substantive qualification. Its contrast alone supplies no finding.
 - `czy ten czas wolno przeznaczyć na mniej pracy` keeps permission and scope. Replacing it with `można ... mniej obowiązków` changes both.
+- `Love Dog był edycją limitowaną, więc sprawdź, czy akurat jest w ofercie. Źródło: Grupa Żabka.` → `Źródło: Grupa Żabka.` when the body already states the past seasonal event (`Żabka miała już różowego hot doga na Walentynki.`).
+- `Typowe godziny to 6:00–23:00, ale sprawdź godziny swojego sklepu.` → `Typowe godziny: 6:00–23:00.` (drop the obvious verification caveat; delete the whole line only if `6:00–23:00` is already established in the section).
+- `To tylko przykład, źródło: GUS.` → `Źródło: GUS.` for real sourced data; keep explicit labels on synthetic or placeholder figures.
+- `Prezentacja z przymrużeniem oka...` is redundant meta-framing when the title and context already signal irony; protect deliberate framing when tone is not otherwise clear.
+- ``Wizualizer służy wyłącznie do pokazu i zrzutów ekranu; oddawanym projektem pozostaje `expert_system/`.`` carries a deliverable boundary: keep the boundary as a plain factual note when not stated elsewhere, and trim only defensive phrasing or repetition.
 
 CLI: `python -B scripts/suggest.py tekst.md --language pl` emits candidate spans.
 `python -B scripts/banned_phrase_scan.py tekst.md --language pl` audits phrases.

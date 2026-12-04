@@ -25,7 +25,19 @@ established for a document or section remain preserved when they clearly cover
 the edited claim. Delete repeated reminders when the retained context preserves
 the source, speaker, evidential status, uncertainty and version or time scope.
 This includes generic warnings about later versions when they merely restate
-an established time scope. Preserve distinctions between speakers, source
+an established time scope. Delete boilerplate CYA disclaimers, obvious
+verification reminders (such as checking local hours or current availability
+in non-operational prose), and meta-framing that explains obvious tone or
+announces that sourced data is an example (such as "tongue-in-cheek
+presentation" when the title already signals irony, or "this is just an
+example, source below"). Keep illustrative or synthetic markers on made-up
+placeholder figures. When body prose already implies temporary or past status
+(for example, a past seasonal offer), delete footer caveats that merely restate
+it as limited or subject to availability, keeping only the plain source notice
+(`Źródło: ...` / `Source: ...`). When a disclaimer carries a non-obvious scope
+or deliverable boundary not stated elsewhere, strip the defensive tone and keep
+it as a plain factual note; strip only the CYA wrapper when the sentence also
+carries a unique fact, range or path. Preserve distinctions between speakers, source
 claims and editorial conclusions, and limitations specific to a claim or test.
 Keep repetition serving sections intended for separate distribution or a
 required notice. Source provenance alone leaves individual claims' evidential
